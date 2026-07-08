@@ -1,0 +1,41 @@
+import { Router } from "express";
+import { UserController } from "../controllers/userController.js";
+import { authMiddleware } from "../middleware/authMiddelware.js";
+import { permissionMiddleware } from "../middleware/permissionMiddleware.js";
+import { validate } from "../middleware/validate.js";
+import { assignRoleSchema, createUserSchema } from "../validators/userValidator.js";
+
+const router = Router();
+const controller = new UserController();
+
+router.post(
+  "/create-user",
+  authMiddleware,
+  permissionMiddleware("create:user"),
+  validate(createUserSchema),
+  controller.createUser,
+);
+
+router.post(
+  "/assign-role",
+  authMiddleware,
+  permissionMiddleware("assign:role"),
+  validate(assignRoleSchema),
+  controller.assignRole,
+);
+
+router.get(
+  "/all-users",
+  authMiddleware,
+  permissionMiddleware("view:user"),
+  controller.getAllUsers,
+);
+
+router.delete(
+  "/users/:id",
+  authMiddleware,
+  permissionMiddleware("delete:user"),
+  controller.deleteUser.bind(controller),
+);
+
+export default router;

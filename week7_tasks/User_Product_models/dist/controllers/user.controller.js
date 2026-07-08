@@ -1,0 +1,72 @@
+import UserService from "../service/user.service.js";
+export const createUser = async (req, res, next) => {
+    try {
+        const { name, email, phone } = req.body;
+        const user = await UserService.createUser({ name, email, phone });
+        res.status(201).json({ message: "User created successfully", data: user });
+    }
+    catch (err) {
+        next(err);
+    }
+};
+export const getAllUsers = async (req, res, next) => {
+    try {
+        const users = await UserService.getAllUsers();
+        res
+            .status(200)
+            .json({ message: "Users fetched successfully", data: users });
+    }
+    catch (err) {
+        next(err);
+    }
+};
+export const getUserById = async (req, res, next) => {
+    try {
+        const id = Number(req.params.id);
+        const user = await UserService.getUserById(id);
+        res.status(200).json({ message: "User fetched successfully", data: user });
+    }
+    catch (err) {
+        next(err);
+    }
+};
+export const getUserByEmail = async (req, res, next) => {
+    try {
+        const email = req.params.email;
+        const user = await UserService.getUserByEmail(email);
+        res.status(200).json({ message: "User fetched successfully", data: user });
+    }
+    catch (err) {
+        next(err);
+    }
+};
+export const updateUser = async (req, res, next) => {
+    try {
+        const id = Number(req.params.id);
+        const { name, email, phone } = req.body;
+        const updatedUser = await UserService.updateUser(id, {
+            name,
+            email,
+            phone,
+        });
+        res
+            .status(200)
+            .json({ message: "User updated successfully", data: updatedUser });
+    }
+    catch (err) {
+        next(err);
+    }
+};
+export const deleteUser = async (req, res, next) => {
+    try {
+        const id = Number(req.params.id);
+        const deletedUser = await UserService.deleteUser(id);
+        res
+            .status(200)
+            .json({ message: "User deleted successfully", data: deletedUser });
+    }
+    catch (err) {
+        next(err);
+    }
+};
+//# sourceMappingURL=user.controller.js.map

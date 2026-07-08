@@ -1,0 +1,1 @@
+[2026-03-30 15:32:55] ERROR: POST /api/v1/upload/profile-picture - Only jpeg,png,jpg,webp files are allowed

@@ -1,0 +1,21 @@
+{
+  "name": "functions",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app/dist/index.ts",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node init && node app/dist/index.js",
+    "dev": "node init && nodemon -q",
+    "build": "node init && tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "nodemon": "^3.1.13",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

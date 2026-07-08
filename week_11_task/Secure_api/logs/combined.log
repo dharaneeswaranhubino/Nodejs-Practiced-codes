@@ -1,0 +1,1102 @@
+[2026-03-27 17:47:10] INFO: [0mPOST /api/v1/auth/login [32m200[0m 264.063 ms - 422[0m
+[2026-03-27 17:47:10] INFO: POST /api/v1/auth/login
+{
+  "status": 200,
+  "duration": "269ms",
+  "ip": "::1",
+  "body": {
+    "email": "dharan@gmail.com",
+    "password": "***"
+  }
+}
+[2026-03-29 14:29:46] ERROR: Redis error: AggregateError
+[2026-03-29 14:29:46] ERROR: Redis error: AggregateError
+[2026-03-29 14:29:47] ERROR: Redis error: AggregateError
+[2026-03-29 14:29:47] ERROR: Redis error: AggregateError
+[2026-03-29 14:29:47] ERROR: Redis error: AggregateError
+[2026-03-29 14:29:48] ERROR: Redis error: AggregateError
+[2026-03-29 14:29:50] ERROR: Redis error: AggregateError
+[2026-03-29 14:29:52] ERROR: Redis error: AggregateError
+[2026-03-29 14:29:54] ERROR: Redis error: AggregateError
+[2026-03-29 14:29:56] ERROR: Redis error: AggregateError
+[2026-03-29 14:29:58] ERROR: Redis error: AggregateError
+[2026-03-29 14:30:00] ERROR: Redis error: AggregateError
+[2026-03-29 14:30:02] ERROR: Redis error: AggregateError
+[2026-03-29 14:30:05] ERROR: Redis error: AggregateError
+[2026-03-29 14:30:07] ERROR: Redis error: AggregateError
+[2026-03-29 14:30:09] ERROR: Redis error: AggregateError
+[2026-03-29 14:30:11] ERROR: Redis error: AggregateError
+[2026-03-29 14:30:13] ERROR: Redis error: AggregateError
+[2026-03-29 14:30:15] ERROR: Redis error: AggregateError
+[2026-03-29 14:30:17] ERROR: Redis error: AggregateError
+[2026-03-29 14:30:20] ERROR: Redis error: AggregateError
+[2026-03-29 14:30:22] ERROR: Redis error: AggregateError
+[2026-03-29 14:30:24] ERROR: Redis error: AggregateError
+[2026-03-29 14:30:26] ERROR: Redis error: AggregateError
+[2026-03-29 15:04:36] INFO: Redis connected successfully!
+[2026-03-29 15:06:36] INFO: [0mPOST /api/v1/auth/register [32m201[0m 327.024 ms - 272[0m
+[2026-03-29 15:06:36] INFO: POST /api/v1/auth/register
+{
+  "status": 201,
+  "duration": "331ms",
+  "ip": "::1",
+  "body": {
+    "name": "Dharanees",
+    "email": "dharanees@gmail.com",
+    "password": "***"
+  }
+}
+[2026-03-29 15:07:05] INFO: [0mPOST /api/v1/auth/login [32m200[0m 203.259 ms - 428[0m
+[2026-03-29 15:07:05] INFO: POST /api/v1/auth/login
+{
+  "status": 200,
+  "duration": "203ms",
+  "ip": "::1",
+  "body": {
+    "email": "dharanees@gmail.com",
+    "password": "***"
+  }
+}
+[2026-03-29 15:08:13] INFO: [0mGET /api/v1/user [33m404[0m 4.583 ms - 150[0m
+[2026-03-29 15:08:13] INFO: GET /api/v1/user
+{
+  "status": 404,
+  "duration": "7ms",
+  "ip": "::1"
+}
+[2026-03-29 15:08:43] INFO: [0mPOST /api/v1/auth/login [32m200[0m 139.635 ms - 428[0m
+[2026-03-29 15:08:43] INFO: POST /api/v1/auth/login
+{
+  "status": 200,
+  "duration": "140ms",
+  "ip": "::1",
+  "body": {
+    "email": "dharanees@gmail.com",
+    "password": "***"
+  }
+}
+[2026-03-29 15:09:36] INFO: [0mPOST /api/v1/auth/login [32m200[0m 157.653 ms - 428[0m
+[2026-03-29 15:09:36] INFO: POST /api/v1/auth/login
+{
+  "status": 200,
+  "duration": "160ms",
+  "ip": "::1",
+  "body": {
+    "email": "dharanees@gmail.com",
+    "password": "***"
+  }
+}
+[2026-03-29 15:09:52] INFO: [0mGET /api/v1/user [33m404[0m 2.319 ms - 150[0m
+[2026-03-29 15:09:52] INFO: GET /api/v1/user
+{
+  "status": 404,
+  "duration": "5ms",
+  "ip": "::1"
+}
+[2026-03-29 15:10:47] INFO: [0mGET /api/v1/all-users [33m404[0m 0.510 ms - 155[0m
+[2026-03-29 15:10:47] INFO: GET /api/v1/all-users
+{
+  "status": 404,
+  "duration": "1ms",
+  "ip": "::1"
+}
+[2026-03-29 15:11:03] INFO: [0mGET /api/v1/user/all-users [32m200[0m 91.284 ms - 83[0m
+[2026-03-29 15:11:03] INFO: GET /api/v1/user/all-users
+{
+  "status": 200,
+  "duration": "94ms",
+  "ip": "::1"
+}
+[2026-03-29 15:11:37] INFO: Redis connected successfully!
+[2026-03-29 15:32:12] INFO: [0mGET /api/v1/user/all-users [33m401[0m 25.856 ms - 27[0m
+[2026-03-29 15:32:12] INFO: GET /api/v1/user/all-users
+{
+  "status": 401,
+  "duration": "37ms",
+  "ip": "::1"
+}
+[2026-03-29 15:32:20] INFO: [0mPOST /api/v1/auth/login [32m200[0m 357.193 ms - 428[0m
+[2026-03-29 15:32:20] INFO: POST /api/v1/auth/login
+{
+  "status": 200,
+  "duration": "354ms",
+  "ip": "::1",
+  "body": {
+    "email": "dharanees@gmail.com",
+    "password": "***"
+  }
+}
+[2026-03-29 15:32:34] INFO: Redis connected successfully!
+[2026-03-29 15:32:59] INFO: [0mGET /api/v1/user/all-users [32m200[0m 92.828 ms - 83[0m
+[2026-03-29 15:32:59] INFO: GET /api/v1/user/all-users
+{
+  "status": 200,
+  "duration": "99ms",
+  "ip": "::1"
+}
+[2026-03-29 15:40:27] INFO: Redis connected successfully!
+[2026-03-29 15:40:34] INFO: Redis connected successfully!
+[2026-03-29 15:40:40] INFO: Redis connected successfully!
+[2026-03-29 15:40:57] INFO: Redis connected successfully!
+[2026-03-29 15:41:14] INFO: Redis connected successfully!
+[2026-03-29 15:41:25] INFO: Redis connected successfully!
+[2026-03-29 15:41:50] INFO: Redis connected successfully!
+[2026-03-29 15:41:53] INFO: Redis connected successfully!
+[2026-03-29 15:42:00] INFO: Redis connected successfully!
+[2026-03-29 15:42:06] INFO: Redis connected successfully!
+[2026-03-29 15:42:25] INFO: Redis connected successfully!
+[2026-03-29 15:42:31] INFO: Redis connected successfully!
+[2026-03-29 15:42:50] INFO: [0mGET /api/v1/user/all-users [32m200[0m 90.379 ms - 83[0m
+[2026-03-29 15:42:50] INFO: GET /api/v1/user/all-users
+{
+  "status": 200,
+  "duration": "95ms",
+  "ip": "::1"
+}
+[2026-03-29 15:44:44] INFO: Redis connected successfully!
+[2026-03-29 15:44:47] INFO: [0mGET /api/v1/user/all-users [32m200[0m 40.959 ms - 83[0m
+[2026-03-29 15:44:47] INFO: GET /api/v1/user/all-users
+{
+  "status": 200,
+  "duration": "48ms",
+  "ip": "::1"
+}
+[2026-03-29 15:45:21] INFO: Redis connected successfully!
+[2026-03-29 15:45:25] INFO: [0mGET /api/v1/user/all-users [32m200[0m 30.214 ms - 83[0m
+[2026-03-29 15:45:25] INFO: GET /api/v1/user/all-users
+{
+  "status": 200,
+  "duration": "37ms",
+  "ip": "::1"
+}
+[2026-03-29 15:47:08] INFO: [0mGET /api/v1/user/all-users [32m200[0m 21.778 ms - 83[0m
+[2026-03-29 15:47:08] INFO: GET /api/v1/user/all-users
+{
+  "status": 200,
+  "duration": "23ms",
+  "ip": "::1"
+}
+[2026-03-29 15:47:59] INFO: [0mPOST /api/v1/auth/register [32m201[0m 205.223 ms - 262[0m
+[2026-03-29 15:47:59] INFO: POST /api/v1/auth/register
+{
+  "status": 201,
+  "duration": "202ms",
+  "ip": "::1",
+  "body": {
+    "name": "Guna",
+    "email": "guna@gmail.com",
+    "password": "***"
+  }
+}
+[2026-03-29 15:48:11] INFO: [0mPOST /api/v1/auth/login [32m200[0m 144.000 ms - 428[0m
+[2026-03-29 15:48:11] INFO: POST /api/v1/auth/login
+{
+  "status": 200,
+  "duration": "145ms",
+  "ip": "::1",
+  "body": {
+    "email": "dharanees@gmail.com",
+    "password": "***"
+  }
+}
+[2026-03-29 15:48:35] INFO: Redis connected successfully!
+[2026-03-29 15:48:42] INFO: [0mGET /api/v1/user/all-users [32m200[0m 71.918 ms - 131[0m
+[2026-03-29 15:48:42] INFO: GET /api/v1/user/all-users
+{
+  "status": 200,
+  "duration": "80ms",
+  "ip": "::1"
+}
+[2026-03-29 15:51:01] INFO: Redis connected successfully!
+[2026-03-29 15:51:12] INFO: Redis connected successfully!
+[2026-03-29 15:51:24] INFO: Redis connected successfully!
+[2026-03-29 15:51:49] INFO: Redis connected successfully!
+[2026-03-29 15:51:59] INFO: Redis connected successfully!
+[2026-03-29 15:52:11] INFO: Redis connected successfully!
+[2026-03-29 15:52:13] INFO: [0mGET /api/v1/user/all-users [32m200[0m 52.264 ms - 131[0m
+[2026-03-29 15:52:13] INFO: GET /api/v1/user/all-users
+{
+  "status": 200,
+  "duration": "66ms",
+  "ip": "::1"
+}
+[2026-03-29 15:52:38] INFO: [0mPOST /api/v1/auth/login [32m200[0m 178.781 ms - 428[0m
+[2026-03-29 15:52:38] INFO: POST /api/v1/auth/login
+{
+  "status": 200,
+  "duration": "178ms",
+  "ip": "::1",
+  "body": {
+    "email": "dharanees@gmail.com",
+    "password": "***"
+  }
+}
+[2026-03-29 15:52:56] INFO: [0mGET /api/v1/user/all-users [32m200[0m 22.976 ms - 131[0m
+[2026-03-29 15:52:56] INFO: GET /api/v1/user/all-users
+{
+  "status": 200,
+  "duration": "24ms",
+  "ip": "::1"
+}
+[2026-03-29 15:53:45] INFO: [0mGET /api/v1/user/all-users [32m200[0m 55.228 ms - 131[0m
+[2026-03-29 15:53:45] INFO: GET /api/v1/user/all-users
+{
+  "status": 200,
+  "duration": "57ms",
+  "ip": "::1"
+}
+[2026-03-29 15:55:51] INFO: Redis connected successfully!
+[2026-03-29 15:55:55] INFO: [0mGET /api/v1/user/all-users [32m200[0m 88.066 ms - 131[0m
+[2026-03-29 15:55:55] INFO: GET /api/v1/user/all-users
+{
+  "status": 200,
+  "duration": "97ms",
+  "ip": "::1"
+}
+[2026-03-29 15:56:09] INFO: [0mGET /api/v1/user/all-users [32m200[0m 37.260 ms - 131[0m
+[2026-03-29 15:56:09] INFO: GET /api/v1/user/all-users
+{
+  "status": 200,
+  "duration": "41ms",
+  "ip": "::1"
+}
+[2026-03-30 17:54:09] INFO: Redis connected successfully!
+[2026-03-30 17:54:35] INFO: Redis connected successfully!
+[2026-03-30 17:55:55] INFO: Redis connected successfully!
+[2026-03-30 17:56:23] INFO: [0mPOST /api/v1/auth/register [33m400[0m 40.778 ms - 49[0m
+[2026-03-30 17:56:23] INFO: POST /api/v1/auth/register
+{
+  "status": 400,
+  "duration": "27ms",
+  "ip": "::1",
+  "body": {
+    "name": "Guna",
+    "email": "guna@gmail.com",
+    "password": "***"
+  }
+}
+[2026-03-30 18:01:09] INFO: Redis connected successfully!
+[2026-03-30 18:01:41] INFO: [0mPOST /api/v1/auth/register [33m400[0m 68.288 ms - 126[0m
+[2026-03-30 18:01:41] INFO: POST /api/v1/auth/register
+{
+  "status": 400,
+  "duration": "75ms",
+  "ip": "::1",
+  "body": {
+    "name": "Guna",
+    "email": "vj@gmail.com",
+    "password": "***"
+  }
+}
+[2026-03-30 18:01:56] INFO: [0mPOST /api/v1/auth/register [32m201[0m 299.625 ms - 189[0m
+[2026-03-30 18:01:56] INFO: POST /api/v1/auth/register
+{
+  "status": 201,
+  "duration": "300ms",
+  "ip": "::1",
+  "body": {
+    "name": "Guna",
+    "email": "vj@gmail.com",
+    "password": "***"
+  }
+}
+[2026-03-30 18:02:36] INFO: [0mPOST /api/v1/auth/login [32m200[0m 211.505 ms - 416[0m
+[2026-03-30 18:02:36] INFO: POST /api/v1/auth/login
+{
+  "status": 200,
+  "duration": "206ms",
+  "ip": "::1",
+  "body": {
+    "email": "vj@gmail.com",
+    "password": "***"
+  }
+}
+[2026-03-30 18:02:58] INFO: [0mPOST /api/v1/upload/profile-picture [32m200[0m 76.249 ms - 334[0m
+[2026-03-30 18:02:58] INFO: POST /api/v1/upload/profile-picture
+{
+  "status": 200,
+  "duration": "78ms",
+  "ip": "::1",
+  "body": {}
+}
+[2026-03-30 18:50:35] INFO: Redis connected successfully!
+[2026-03-30 18:50:40] INFO: Redis connected successfully!
+[2026-03-30 18:51:18] INFO: Redis connected successfully!
+[2026-03-30 18:51:20] INFO: Redis connected successfully!
+[2026-03-30 18:52:29] INFO: Redis connected successfully!
+[2026-03-30 18:52:55] INFO: Redis connected successfully!
+[2026-03-30 18:53:53] INFO: Redis connected successfully!
+[2026-03-30 18:54:12] INFO: Redis connected successfully!
+[2026-03-30 18:55:31] INFO: Redis connected successfully!
+[2026-03-30 18:55:40] INFO: Redis connected successfully!
+[2026-03-30 18:55:42] INFO: Redis connected successfully!
+[2026-03-30 18:55:58] INFO: Redis connected successfully!
+[2026-03-30 18:56:04] INFO: Redis connected successfully!
+[2026-03-30 18:56:11] INFO: Redis connected successfully!
+[2026-03-30 18:56:13] INFO: Redis connected successfully!
+[2026-03-30 18:56:23] INFO: Redis connected successfully!
+[2026-03-30 18:56:29] INFO: Redis connected successfully!
+[2026-03-30 18:56:37] INFO: Redis connected successfully!
+[2026-03-30 18:56:45] INFO: Redis connected successfully!
+[2026-03-30 18:56:48] INFO: Redis connected successfully!
+[2026-03-30 18:56:50] INFO: Redis connected successfully!
+[2026-03-30 18:56:57] INFO: Redis connected successfully!
+[2026-03-30 18:57:02] INFO: Redis connected successfully!
+[2026-03-30 18:57:05] INFO: Redis connected successfully!
+[2026-03-30 18:57:07] INFO: Redis connected successfully!
+[2026-03-30 18:57:12] INFO: Redis connected successfully!
+[2026-03-30 18:57:14] INFO: Redis connected successfully!
+[2026-03-30 18:57:20] INFO: Redis connected successfully!
+[2026-03-30 18:57:31] INFO: Redis connected successfully!
+[2026-03-30 18:57:37] INFO: Redis connected successfully!
+[2026-03-30 18:57:40] INFO: Redis connected successfully!
+[2026-03-30 18:57:45] INFO: Redis connected successfully!
+[2026-03-30 18:57:50] INFO: Redis connected successfully!
+[2026-03-30 18:57:54] INFO: Redis connected successfully!
+[2026-03-30 18:57:58] INFO: Redis connected successfully!
+[2026-03-30 18:58:33] INFO: Redis connected successfully!
+[2026-03-30 19:01:16] INFO: Redis connected successfully!
+[2026-03-30 19:01:40] INFO: Redis connected successfully!
+[2026-03-30 19:02:23] INFO: Redis connected successfully!
+[2026-03-30 19:02:27] INFO: Redis connected successfully!
+[2026-03-30 19:02:30] INFO: Redis connected successfully!
+[2026-03-30 19:02:41] INFO: Redis connected successfully!
+[2026-03-30 19:02:45] INFO: Redis connected successfully!
+[2026-03-30 19:07:13] INFO: Redis connected successfully!
+[2026-03-30 19:09:00] INFO: Redis connected successfully!
+[2026-03-30 19:09:04] INFO: Redis connected successfully!
+[2026-03-30 19:09:12] INFO: Redis connected successfully!
+[2026-03-30 19:25:10] INFO: Redis connected successfully!
+[2026-03-30 19:33:53] INFO: Redis connected successfully!
+[2026-03-30 19:34:34] INFO: Redis connected successfully!
+[2026-03-30 19:34:40] INFO: Redis connected successfully!
+[2026-03-30 19:34:48] INFO: Redis connected successfully!
+[2026-03-30 19:36:09] INFO: Redis connected successfully!
+[2026-03-30 19:37:07] INFO: Redis connected successfully!
+[2026-03-31 08:45:00] INFO: Redis connected successfully!
+[2026-03-31 08:46:55] INFO: [0mPOST /api/v1/auth/register [32m201[0m 317.573 ms - 193[0m
+[2026-03-31 08:46:55] INFO: POST /api/v1/auth/register
+{
+  "status": 201,
+  "duration": "318ms",
+  "ip": "::1",
+  "body": {
+    "name": "Kalai",
+    "email": "kalai@gmail.com",
+    "password": "***"
+  }
+}
+[2026-03-31 08:47:14] INFO: [0mPOST /api/v1/auth/login [32m200[0m 110.971 ms - 420[0m
+[2026-03-31 08:47:14] INFO: POST /api/v1/auth/login
+{
+  "status": 200,
+  "duration": "107ms",
+  "ip": "::1",
+  "body": {
+    "email": "kalai@gmail.com",
+    "password": "***"
+  }
+}
+[2026-03-31 08:47:30] INFO: [0mPOST /api/v1/upload/profile-picture [33m401[0m 5.984 ms - 27[0m
+[2026-03-31 08:47:30] INFO: POST /api/v1/upload/profile-picture
+{
+  "status": 401,
+  "duration": "8ms",
+  "ip": "::1"
+}
+[2026-03-31 08:47:43] INFO: [0mPOST /api/v1/upload/profile-picture [32m200[0m 54.815 ms - 338[0m
+[2026-03-31 08:47:43] INFO: POST /api/v1/upload/profile-picture
+{
+  "status": 200,
+  "duration": "57ms",
+  "ip": "::1",
+  "body": {}
+}
+[2026-03-31 08:50:02] INFO: Redis connected successfully!
+[2026-04-01 14:23:15] INFO: Redis connected successfully!
+[2026-04-03 15:44:07] INFO: Redis connected successfully!
+[2026-04-03 15:45:32] INFO: [0mGET /api-docs [36m301[0m 2.144 ms - 158[0m
+[2026-04-03 15:45:32] INFO: GET /api-docs
+{
+  "status": 301,
+  "duration": "5ms",
+  "ip": "::1"
+}
+[2026-04-03 15:45:32] INFO: [0mGET /api-docs/ [32m200[0m 1.952 ms - 3106[0m
+[2026-04-03 15:45:32] INFO: GET /api-docs/
+{
+  "status": 200,
+  "duration": "5ms",
+  "ip": "::1"
+}
+[2026-04-03 15:45:32] INFO: [0mGET /api-docs/swagger-ui.css [32m200[0m 2.643 ms - 178890[0m
+[2026-04-03 15:45:32] INFO: GET /api-docs/swagger-ui.css
+{
+  "status": 200,
+  "duration": "13ms",
+  "ip": "::1"
+}
+[2026-04-03 15:45:32] INFO: [0mGET /api-docs/swagger-ui-init.js [32m200[0m 0.514 ms - 5308[0m
+[2026-04-03 15:45:32] INFO: GET /api-docs/swagger-ui-init.js
+{
+  "status": 200,
+  "duration": "1ms",
+  "ip": "::1"
+}
+[2026-04-03 15:45:32] INFO: [0mGET /api-docs/swagger-ui-standalone-preset.js [32m200[0m 10.373 ms - 251800[0m
+[2026-04-03 15:45:32] INFO: GET /api-docs/swagger-ui-standalone-preset.js
+{
+  "status": 200,
+  "duration": "13ms",
+  "ip": "::1"
+}
+[2026-04-03 15:45:32] INFO: [0mGET /api-docs/swagger-ui-bundle.js [32m200[0m 12.393 ms - 1526890[0m
+[2026-04-03 15:45:32] INFO: GET /api-docs/swagger-ui-bundle.js
+{
+  "status": 200,
+  "duration": "31ms",
+  "ip": "::1"
+}
+[2026-04-03 15:45:32] INFO: [0mGET /api-docs/favicon-32x32.png [32m200[0m 0.785 ms - 628[0m
+[2026-04-03 15:45:32] INFO: GET /api-docs/favicon-32x32.png
+{
+  "status": 200,
+  "duration": "1ms",
+  "ip": "::1"
+}
+[2026-04-03 15:47:18] INFO: [0mPOST /api/auth/register [33m404[0m 37.866 ms - 157[0m
+[2026-04-03 15:47:18] INFO: POST /api/auth/register
+{
+  "status": 404,
+  "duration": "38ms",
+  "ip": "::1"
+}
+[2026-04-03 15:58:00] INFO: Redis connected successfully!
+[2026-04-03 15:58:25] INFO: Redis connected successfully!
+[2026-04-03 15:58:30] INFO: Redis connected successfully!
+[2026-04-03 15:58:36] INFO: Redis connected successfully!
+[2026-04-03 15:58:41] INFO: Redis connected successfully!
+[2026-04-03 15:58:48] INFO: Redis connected successfully!
+[2026-04-03 15:58:50] INFO: Redis connected successfully!
+[2026-04-03 15:59:01] INFO: Redis connected successfully!
+[2026-04-03 15:59:05] INFO: Redis connected successfully!
+[2026-04-03 15:59:09] INFO: Redis connected successfully!
+[2026-04-03 15:59:14] INFO: Redis connected successfully!
+[2026-04-03 15:59:21] INFO: [0mPOST /api/auth/register [33m404[0m 5.805 ms - 157[0m
+[2026-04-03 15:59:21] INFO: POST /api/auth/register
+{
+  "status": 404,
+  "duration": "8ms",
+  "ip": "::1"
+}
+[2026-04-03 15:59:22] INFO: [0mPOST /api/auth/register [33m404[0m 0.744 ms - 157[0m
+[2026-04-03 15:59:22] INFO: POST /api/auth/register
+{
+  "status": 404,
+  "duration": "2ms",
+  "ip": "::1"
+}
+[2026-04-03 15:59:40] INFO: Redis connected successfully!
+[2026-04-03 15:59:40] INFO: [0mGET /api-docs/ [36m304[0m 5.697 ms - -[0m
+[2026-04-03 15:59:40] INFO: GET /api-docs/
+{
+  "status": 304,
+  "duration": "8ms",
+  "ip": "::1"
+}
+[2026-04-03 15:59:40] INFO: [0mGET /api-docs/swagger-ui.css [36m304[0m 1.245 ms - -[0m
+[2026-04-03 15:59:40] INFO: GET /api-docs/swagger-ui.css
+{
+  "status": 304,
+  "duration": "2ms",
+  "ip": "::1"
+}
+[2026-04-03 15:59:40] INFO: [0mGET /api-docs/swagger-ui-bundle.js [36m304[0m 2.647 ms - -[0m
+[2026-04-03 15:59:40] INFO: GET /api-docs/swagger-ui-bundle.js
+{
+  "status": 304,
+  "duration": "4ms",
+  "ip": "::1"
+}
+[2026-04-03 15:59:40] INFO: [0mGET /api-docs/swagger-ui-standalone-preset.js [36m304[0m 4.038 ms - -[0m
+[2026-04-03 15:59:40] INFO: GET /api-docs/swagger-ui-standalone-preset.js
+{
+  "status": 304,
+  "duration": "6ms",
+  "ip": "::ffff:127.0.0.1"
+}
+[2026-04-03 15:59:40] INFO: [0mGET /api-docs/swagger-ui-init.js [32m200[0m 0.454 ms - 5424[0m
+[2026-04-03 15:59:40] INFO: GET /api-docs/swagger-ui-init.js
+{
+  "status": 200,
+  "duration": "1ms",
+  "ip": "::ffff:127.0.0.1"
+}
+[2026-04-03 15:59:41] INFO: [0mGET /api-docs/favicon-32x32.png [36m304[0m 0.819 ms - -[0m
+[2026-04-03 15:59:41] INFO: GET /api-docs/favicon-32x32.png
+{
+  "status": 304,
+  "duration": "1ms",
+  "ip": "::ffff:127.0.0.1"
+}
+[2026-04-03 17:28:16] INFO: [0mPOST /api/auth/register [33m404[0m 5.347 ms - 157[0m
+[2026-04-03 17:28:16] INFO: POST /api/auth/register
+{
+  "status": 404,
+  "duration": "9ms",
+  "ip": "::1"
+}
+[2026-04-03 17:30:49] INFO: Redis connected successfully!
+[2026-04-03 17:31:02] INFO: Redis connected successfully!
+[2026-04-03 17:31:09] INFO: Redis connected successfully!
+[2026-04-03 17:31:20] INFO: Redis connected successfully!
+[2026-04-03 17:31:27] INFO: [0mGET /api-docs/ [36m304[0m 8.147 ms - -[0m
+[2026-04-03 17:31:27] INFO: GET /api-docs/
+{
+  "status": 304,
+  "duration": "15ms",
+  "ip": "::1"
+}
+[2026-04-03 17:31:27] INFO: [0mGET /api-docs/swagger-ui.css [36m304[0m 1.373 ms - -[0m
+[2026-04-03 17:31:27] INFO: GET /api-docs/swagger-ui.css
+{
+  "status": 304,
+  "duration": "2ms",
+  "ip": "::1"
+}
+[2026-04-03 17:31:27] INFO: [0mGET /api-docs/swagger-ui-init.js [32m200[0m 0.858 ms - 5436[0m
+[2026-04-03 17:31:27] INFO: GET /api-docs/swagger-ui-init.js
+{
+  "status": 200,
+  "duration": "2ms",
+  "ip": "::1"
+}
+[2026-04-03 17:31:27] INFO: [0mGET /api-docs/swagger-ui-bundle.js [36m304[0m 7.260 ms - -[0m
+[2026-04-03 17:31:27] INFO: GET /api-docs/swagger-ui-bundle.js
+{
+  "status": 304,
+  "duration": "10ms",
+  "ip": "::1"
+}
+[2026-04-03 17:31:27] INFO: [0mGET /api-docs/swagger-ui-standalone-preset.js [36m304[0m 9.885 ms - -[0m
+[2026-04-03 17:31:27] INFO: GET /api-docs/swagger-ui-standalone-preset.js
+{
+  "status": 304,
+  "duration": "11ms",
+  "ip": "::1"
+}
+[2026-04-03 17:31:28] INFO: [0mGET /api-docs/favicon-32x32.png [36m304[0m 1.270 ms - -[0m
+[2026-04-03 17:31:28] INFO: GET /api-docs/favicon-32x32.png
+{
+  "status": 304,
+  "duration": "3ms",
+  "ip": "::1"
+}
+[2026-04-03 17:31:56] INFO: [0mPOST /api/v1/auth/register [32m201[0m 415.695 ms - 199[0m
+[2026-04-03 17:31:56] INFO: POST /api/v1/auth/register
+{
+  "status": 201,
+  "duration": "417ms",
+  "ip": "::1",
+  "body": {
+    "name": "Quod officiis sed mo",
+    "email": "Nostrud@gmail.com",
+    "password": "***"
+  }
+}
+[2026-04-03 17:32:56] INFO: [0mPOST /api/v1/auth/login [32m200[0m 250.657 ms - 437[0m
+[2026-04-03 17:32:56] INFO: POST /api/v1/auth/login
+{
+  "status": 200,
+  "duration": "250ms",
+  "ip": "::1",
+  "body": {
+    "email": "Nostrud@gmail.com",
+    "password": "***"
+  }
+}
+[2026-04-03 17:33:29] INFO: [0mPOST /api/v1/auth/refresh [33m401[0m 23.008 ms - 42[0m
+[2026-04-03 17:33:29] INFO: POST /api/v1/auth/refresh
+{
+  "status": 401,
+  "duration": "24ms",
+  "ip": "::1",
+  "body": {
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NSwiaWF0IjoxNzc1MjE3Nzc2LCJleHAiOjE3NzU4MjI1NzZ9.an9gDfBlCOpEwdy2lZo-QpwghDqMEwntp04mBYhelUw"
+  }
+}
+[2026-04-03 17:33:56] INFO: [0mPOST /api/v1/auth/logout [33m401[0m 1.281 ms - 31[0m
+[2026-04-03 17:33:56] INFO: POST /api/v1/auth/logout
+{
+  "status": 401,
+  "duration": "11ms",
+  "ip": "::1"
+}
+[2026-04-03 17:35:30] INFO: [0mPOST /api/v1/auth/refresh [33m401[0m 3.009 ms - 42[0m
+[2026-04-03 17:35:30] INFO: POST /api/v1/auth/refresh
+{
+  "status": 401,
+  "duration": "4ms",
+  "ip": "::1",
+  "body": {
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NSwiaWF0IjoxNzc1MjE3Nzc2LCJleHAiOjE3NzU4MjI1NzZ9.an9gDfBlCOpEwdy2lZo-QpwghDqMEwntp04mBYhelUw"
+  }
+}
+[2026-04-03 17:35:39] INFO: [0mPOST /api/v1/auth/login [32m200[0m 207.288 ms - 437[0m
+[2026-04-03 17:35:39] INFO: POST /api/v1/auth/login
+{
+  "status": 200,
+  "duration": "208ms",
+  "ip": "::1",
+  "body": {
+    "email": "Nostrud@gmail.com",
+    "password": "***"
+  }
+}
+[2026-04-03 17:36:34] INFO: [0mPOST /api/v1/auth/refresh [33m401[0m 1.176 ms - 51[0m
+[2026-04-03 17:36:34] INFO: POST /api/v1/auth/refresh
+{
+  "status": 401,
+  "duration": "2ms",
+  "ip": "::1",
+  "body": {
+    "refreshToken": "eeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NSwiaWF0IjoxNzc1MjE3OTM5LCJleHAiOjE3NzU4MjI3Mzl9.2zMszg2x90GA9e16Q5KUobeZrY7em2fGNV6bU-wMZ1U"
+  }
+}
+[2026-04-03 17:37:03] INFO: Redis connected successfully!
+[2026-04-03 17:40:06] INFO: [0mPOST /api/v1/auth/login [32m200[0m 152.352 ms - 437[0m
+[2026-04-03 17:40:06] INFO: POST /api/v1/auth/login
+{
+  "status": 200,
+  "duration": "161ms",
+  "ip": "::1",
+  "body": {
+    "email": "Nostrud@gmail.com",
+    "password": "***"
+  }
+}
+[2026-04-03 17:40:33] INFO: [0mPOST /api/v1/auth/refresh [33m401[0m 26.855 ms - 42[0m
+[2026-04-03 17:40:33] INFO: POST /api/v1/auth/refresh
+{
+  "status": 401,
+  "duration": "28ms",
+  "ip": "::1",
+  "body": {
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NSwiaWF0IjoxNzc1MjE4MjA2LCJleHAiOjE3NzU4MjMwMDZ9.yUx_Cc7jC0qKYM-QIJXexctGAVvTRB5fm_niy49nUqM"
+  }
+}
+[2026-04-03 17:57:46] INFO: Redis connected successfully!
+[2026-04-03 18:04:55] INFO: [0mPOST /api/v1/auth/register [33m400[0m 18.697 ms - 92[0m
+[2026-04-03 18:04:55] INFO: POST /api/v1/auth/register
+{
+  "status": 400,
+  "duration": "20ms",
+  "ip": "::1"
+}
+[2026-04-03 18:06:27] INFO: [0mPOST /api/v1/auth/register [33m400[0m 2.229 ms - 92[0m
+[2026-04-03 18:06:27] INFO: POST /api/v1/auth/register
+{
+  "status": 400,
+  "duration": "3ms",
+  "ip": "::1"
+}
+[2026-04-03 18:13:35] INFO: Redis connected successfully!
+[2026-04-03 18:13:44] INFO: [0mPOST /api/v1/auth/register [33m400[0m 5.234 ms - 92[0m
+[2026-04-03 18:13:44] INFO: POST /api/v1/auth/register
+{
+  "status": 400,
+  "duration": "7ms",
+  "ip": "::1"
+}
+[2026-04-03 18:13:53] INFO: [0mPOST /api/v1/auth/register [33m400[0m 1.524 ms - 92[0m
+[2026-04-03 18:13:53] INFO: POST /api/v1/auth/register
+{
+  "status": 400,
+  "duration": "3ms",
+  "ip": "::1"
+}
+[2026-04-03 18:14:35] INFO: Redis connected successfully!
+[2026-04-03 18:14:39] INFO: [0mPOST /api/v1/auth/register [33m400[0m 3.766 ms - 92[0m
+[2026-04-03 18:14:39] INFO: POST /api/v1/auth/register
+{
+  "status": 400,
+  "duration": "6ms",
+  "ip": "::1"
+}
+[2026-04-03 18:19:59] INFO: Redis connected successfully!
+[2026-04-03 18:20:03] INFO: Redis connected successfully!
+[2026-04-03 18:20:11] INFO: Redis connected successfully!
+[2026-04-03 18:20:15] INFO: [0mPOST /api/v1/auth/register [33m400[0m 7.228 ms - 92[0m
+[2026-04-03 18:20:15] INFO: POST /api/v1/auth/register
+{
+  "status": 400,
+  "duration": "9ms",
+  "ip": "::1"
+}
+[2026-04-03 18:21:00] INFO: [0mPOST /api/v1/auth/register [33m400[0m 1.849 ms - 92[0m
+[2026-04-03 18:21:00] INFO: POST /api/v1/auth/register
+{
+  "status": 400,
+  "duration": "3ms",
+  "ip": "::1"
+}
+[2026-04-03 18:22:09] INFO: Redis connected successfully!
+[2026-04-03 18:22:13] INFO: [0mPOST /api/v1/auth/register [33m400[0m 5.608 ms - 92[0m
+[2026-04-03 18:22:13] INFO: POST /api/v1/auth/register
+{
+  "status": 400,
+  "duration": "9ms",
+  "ip": "::1"
+}
+[2026-04-03 18:24:50] ERROR: POST /api/v1/auth/register - Unexpected field
+[2026-04-03 18:24:50] INFO: [0mPOST /api/v1/auth/register [31m500[0m 6.496 ms - 46[0m
+[2026-04-03 18:24:50] INFO: POST /api/v1/auth/register
+{
+  "status": 500,
+  "duration": "8ms",
+  "ip": "::1",
+  "body": {
+    "name": "Vj",
+    "email": "vj@gmail.com",
+    "password": "***"
+  }
+}
+[2026-04-03 18:25:38] ERROR: POST /api/v1/auth/register - Unexpected field
+[2026-04-03 18:25:38] INFO: [0mPOST /api/v1/auth/register [31m500[0m 2.510 ms - 46[0m
+[2026-04-03 18:25:38] INFO: POST /api/v1/auth/register
+{
+  "status": 500,
+  "duration": "4ms",
+  "ip": "::1",
+  "body": {
+    "name": "Vj",
+    "email": "vj@gmail.com",
+    "password": "***"
+  }
+}
+[2026-04-03 18:25:56] ERROR: POST /api/v1/auth/register - User already exists
+[2026-04-03 18:25:56] INFO: [0mPOST /api/v1/auth/register [31m500[0m 31.647 ms - 49[0m
+[2026-04-03 18:25:56] INFO: POST /api/v1/auth/register
+{
+  "status": 500,
+  "duration": "32ms",
+  "ip": "::1",
+  "body": {
+    "name": "Vj",
+    "email": "vj@gmail.com",
+    "password": "***"
+  }
+}
+[2026-04-03 18:26:07] ERROR: POST /api/v1/auth/register - User already exists
+[2026-04-03 18:26:07] INFO: [0mPOST /api/v1/auth/register [31m500[0m 10.784 ms - 49[0m
+[2026-04-03 18:26:07] INFO: POST /api/v1/auth/register
+{
+  "status": 500,
+  "duration": "11ms",
+  "ip": "::1",
+  "body": {
+    "name": "Vj",
+    "email": "vj@gmail.com",
+    "password": "***"
+  }
+}
+[2026-04-03 18:26:21] INFO: [0mPOST /api/v1/auth/register [32m201[0m 95.143 ms - 177[0m
+[2026-04-03 18:26:21] INFO: POST /api/v1/auth/register
+{
+  "status": 201,
+  "duration": "95ms",
+  "ip": "::1",
+  "body": {
+    "name": "Vjr",
+    "email": "vjr@gmail.com",
+    "password": "***"
+  }
+}
+[2026-04-03 18:26:47] INFO: [0mGET /api/v1/auth/login [33m404[0m 0.911 ms - 156[0m
+[2026-04-03 18:26:47] INFO: GET /api/v1/auth/login
+{
+  "status": 404,
+  "duration": "2ms",
+  "ip": "::1"
+}
+[2026-04-03 18:27:44] INFO: [0mGET /api/v1/auth/login [33m404[0m 0.657 ms - 156[0m
+[2026-04-03 18:27:44] INFO: GET /api/v1/auth/login
+{
+  "status": 404,
+  "duration": "1ms",
+  "ip": "::1"
+}
+[2026-04-03 18:28:32] INFO: [0mGET /api/v1/auth/login [33m404[0m 1.184 ms - 156[0m
+[2026-04-03 18:28:32] INFO: GET /api/v1/auth/login
+{
+  "status": 404,
+  "duration": "3ms",
+  "ip": "::1"
+}
+[2026-04-03 18:28:37] INFO: [0mGET /api/v1/auth/login [33m404[0m 5.763 ms - 156[0m
+[2026-04-03 18:28:37] INFO: GET /api/v1/auth/login
+{
+  "status": 404,
+  "duration": "2ms",
+  "ip": "::1",
+  "body": {
+    "email": "vjr@gmail.com",
+    "password": "***"
+  }
+}
+[2026-04-03 18:28:41] INFO: [0mGET /api/v1/auth/login [33m404[0m 0.798 ms - 156[0m
+[2026-04-03 18:28:41] INFO: GET /api/v1/auth/login
+{
+  "status": 404,
+  "duration": "2ms",
+  "ip": "::1",
+  "body": {
+    "email": "vjr@gmail.com",
+    "password": "***"
+  }
+}
+[2026-04-03 18:29:32] INFO: Redis connected successfully!
+[2026-04-03 18:29:36] INFO: [0mGET /api/v1/auth/login [33m404[0m 5.797 ms - 156[0m
+[2026-04-03 18:29:36] INFO: GET /api/v1/auth/login
+{
+  "status": 404,
+  "duration": "5ms",
+  "ip": "::1",
+  "body": {
+    "email": "vjr@gmail.com",
+    "password": "***"
+  }
+}
+[2026-04-03 18:29:40] INFO: [0mPOST /api/v1/auth/login [32m200[0m 104.496 ms - 416[0m
+[2026-04-03 18:29:40] INFO: POST /api/v1/auth/login
+{
+  "status": 200,
+  "duration": "103ms",
+  "ip": "::1",
+  "body": {
+    "email": "vjr@gmail.com",
+    "password": "***"
+  }
+}
+[2026-04-03 18:30:11] INFO: [0mGET /api/v1/auth/refresh [33m404[0m 0.648 ms - 158[0m
+[2026-04-03 18:30:11] INFO: GET /api/v1/auth/refresh
+{
+  "status": 404,
+  "duration": "1ms",
+  "ip": "::1",
+  "body": {
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NiwiaWF0IjoxNzc1MjIxMTgwLCJleHAiOjE3NzU4MjU5ODB9.HzgSDiEgV6w62hUCS-AyeWx_Xt95duHy0JF2H-7Nplo"
+  }
+}
+[2026-04-03 18:30:39] INFO: [0mPOST /api/v1/auth/refresh [33m401[0m 15.442 ms - 42[0m
+[2026-04-03 18:30:39] INFO: POST /api/v1/auth/refresh
+{
+  "status": 401,
+  "duration": "15ms",
+  "ip": "::1",
+  "body": {
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NiwiaWF0IjoxNzc1MjIxMTgwLCJleHAiOjE3NzU4MjU5ODB9.HzgSDiEgV6w62hUCS-AyeWx_Xt95duHy0JF2H-7Nplo"
+  }
+}
+[2026-04-03 18:31:01] INFO: [0mPOST /api/v1/auth/refresh [33m401[0m 2.848 ms - 42[0m
+[2026-04-03 18:31:01] INFO: POST /api/v1/auth/refresh
+{
+  "status": 401,
+  "duration": "5ms",
+  "ip": "::1",
+  "body": {
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NiwiaWF0IjoxNzc1MjIxMTgwLCJleHAiOjE3NzU4MjU5ODB9.HzgSDiEgV6w62hUCS-AyeWx_Xt95duHy0JF2H-7Nplo"
+  }
+}
+[2026-04-03 18:31:05] INFO: [0mPOST /api/v1/auth/refresh [33m401[0m 3.519 ms - 42[0m
+[2026-04-03 18:31:05] INFO: POST /api/v1/auth/refresh
+{
+  "status": 401,
+  "duration": "5ms",
+  "ip": "::1",
+  "body": {
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NiwiaWF0IjoxNzc1MjIxMTgwLCJleHAiOjE3NzU4MjU5ODB9.HzgSDiEgV6w62hUCS-AyeWx_Xt95duHy0JF2H-7Nplo"
+  }
+}
+[2026-04-03 18:31:10] INFO: [0mPOST /api/v1/auth/refresh [33m401[0m 1.661 ms - 42[0m
+[2026-04-03 18:31:10] INFO: POST /api/v1/auth/refresh
+{
+  "status": 401,
+  "duration": "2ms",
+  "ip": "::1",
+  "body": {
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NiwiaWF0IjoxNzc1MjIxMTgwLCJleHAiOjE3NzU4MjU5ODB9.HzgSDiEgV6w62hUCS-AyeWx_Xt95duHy0JF2H-7Nplo"
+  }
+}
+[2026-04-03 18:31:32] INFO: [0mPOST /api/v1/auth/refresh [33m401[0m 18.829 ms - 42[0m
+[2026-04-03 18:31:32] INFO: POST /api/v1/auth/refresh
+{
+  "status": 401,
+  "duration": "3ms",
+  "ip": "::1",
+  "body": {
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NiwiaWF0IjoxNzc1MjIxMTgwLCJleHAiOjE3NzU4MjU5ODB9.HzgSDiEgV6w62hUCS-AyeWx_Xt95duHy0JF2H-7Nplo"
+  }
+}
+[2026-04-03 18:32:38] INFO: [0mGET /api/v1/auth/logout [33m404[0m 0.559 ms - 157[0m
+[2026-04-03 18:32:38] INFO: GET /api/v1/auth/logout
+{
+  "status": 404,
+  "duration": "2ms",
+  "ip": "::1"
+}
+[2026-04-03 18:32:42] INFO: [0mPOST /api/v1/auth/logout [33m401[0m 0.674 ms - 31[0m
+[2026-04-03 18:32:42] INFO: POST /api/v1/auth/logout
+{
+  "status": 401,
+  "duration": "1ms",
+  "ip": "::1"
+}
+[2026-04-03 18:33:00] INFO: [0mPOST /api/v1/auth/logout [32m200[0m 38.777 ms - 52[0m
+[2026-04-03 18:33:00] INFO: POST /api/v1/auth/logout
+{
+  "status": 200,
+  "duration": "39ms",
+  "ip": "::1"
+}
+[2026-04-03 18:35:10] INFO: Redis connected successfully!
+[2026-04-03 18:35:16] INFO: [0mPOST /api/v1/auth/login [32m200[0m 256.152 ms - 416[0m
+[2026-04-03 18:35:16] INFO: POST /api/v1/auth/login
+{
+  "status": 200,
+  "duration": "258ms",
+  "ip": "::1",
+  "body": {
+    "email": "vjr@gmail.com",
+    "password": "***"
+  }
+}
+[2026-04-03 18:35:21] INFO: [0mPOST /api/v1/auth/login [32m200[0m 139.081 ms - 416[0m
+[2026-04-03 18:35:21] INFO: POST /api/v1/auth/login
+{
+  "status": 200,
+  "duration": "140ms",
+  "ip": "::1",
+  "body": {
+    "email": "vjr@gmail.com",
+    "password": "***"
+  }
+}
+[2026-04-03 18:35:35] INFO: [0mPOST /api/v1/auth/refresh [33m401[0m 18.227 ms - 42[0m
+[2026-04-03 18:35:35] INFO: POST /api/v1/auth/refresh
+{
+  "status": 401,
+  "duration": "19ms",
+  "ip": "::1",
+  "body": {
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NiwiaWF0IjoxNzc1MjIxNTIxLCJleHAiOjE3NzU4MjYzMjF9.o4PodHklfgb5a3kjGoabzgB8AiJkwZlGN8Y1rqODWw8"
+  }
+}
+[2026-04-03 18:40:24] INFO: Redis connected successfully!
+[2026-04-03 18:47:53] INFO: Redis connected successfully!
+[2026-04-03 18:47:55] INFO: Redis connected successfully!
+[2026-04-03 18:48:09] INFO: Redis connected successfully!
+[2026-04-03 18:49:03] INFO: Redis connected successfully!
+[2026-04-03 18:49:08] INFO: Redis connected successfully!
+[2026-04-03 18:49:12] INFO: [0mPOST /api/v1/auth/login [32m200[0m 95.468 ms - 416[0m
+[2026-04-03 18:49:12] INFO: POST /api/v1/auth/login
+{
+  "status": 200,
+  "duration": "94ms",
+  "ip": "::1",
+  "body": {
+    "email": "vjr@gmail.com",
+    "password": "***"
+  }
+}
+[2026-04-03 18:49:46] INFO: [0mPOST /api/v1/auth/refresh [32m200[0m 24.184 ms - 179[0m
+[2026-04-03 18:49:46] INFO: POST /api/v1/auth/refresh
+{
+  "status": 200,
+  "duration": "24ms",
+  "ip": "::1",
+  "body": {
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NiwiaWF0IjoxNzc1MjIyMzUyLCJleHAiOjE3NzU4MjcxNTJ9.Fv3xCqfhsFHh_P6suoCT6ZHzOsjpREHxJdGKzT2RYmU"
+  }
+}
+[2026-04-03 18:50:19] INFO: Redis connected successfully!
+[2026-04-03 18:50:28] INFO: Redis connected successfully!
+[2026-04-03 18:55:10] INFO: Redis connected successfully!
+[2026-04-03 18:55:25] INFO: [0mGET /api-docs/ [36m304[0m 18.491 ms - -[0m
+[2026-04-03 18:55:25] INFO: GET /api-docs/
+{
+  "status": 304,
+  "duration": "27ms",
+  "ip": "::1"
+}
+[2026-04-03 18:55:25] INFO: [0mGET /api-docs/swagger-ui.css [36m304[0m 3.536 ms - -[0m
+[2026-04-03 18:55:25] INFO: GET /api-docs/swagger-ui.css
+{
+  "status": 304,
+  "duration": "7ms",
+  "ip": "::1"
+}
+[2026-04-03 18:55:25] INFO: [0mGET /api-docs/swagger-ui-bundle.js [36m304[0m 4.220 ms - -[0m
+[2026-04-03 18:55:25] INFO: GET /api-docs/swagger-ui-bundle.js
+{
+  "status": 304,
+  "duration": "6ms",
+  "ip": "::1"
+}
+[2026-04-03 18:55:25] INFO: [0mGET /api-docs/swagger-ui-init.js [36m304[0m 1.239 ms - -[0m
+[2026-04-03 18:55:25] INFO: GET /api-docs/swagger-ui-init.js
+{
+  "status": 304,
+  "duration": "2ms",
+  "ip": "::1"
+}
+[2026-04-03 18:55:25] INFO: [0mGET /api-docs/swagger-ui-standalone-preset.js [36m304[0m 12.837 ms - -[0m
+[2026-04-03 18:55:25] INFO: GET /api-docs/swagger-ui-standalone-preset.js
+{
+  "status": 304,
+  "duration": "15ms",
+  "ip": "::1"
+}
+[2026-04-03 18:55:25] INFO: [0mGET /api-docs/favicon-32x32.png [36m304[0m 1.658 ms - -[0m
+[2026-04-03 18:55:25] INFO: GET /api-docs/favicon-32x32.png
+{
+  "status": 304,
+  "duration": "3ms",
+  "ip": "::1"
+}
+[2026-04-03 18:55:50] INFO: [0mPOST /api/v1/auth/login [32m200[0m 145.280 ms - 416[0m
+[2026-04-03 18:55:50] INFO: POST /api/v1/auth/login
+{
+  "status": 200,
+  "duration": "144ms",
+  "ip": "::1",
+  "body": {
+    "email": "vjr@gmail.com",
+    "password": "***"
+  }
+}
+[2026-04-03 18:56:12] INFO: [0mPOST /api/v1/auth/refresh [32m200[0m 19.215 ms - 179[0m
+[2026-04-03 18:56:12] INFO: POST /api/v1/auth/refresh
+{
+  "status": 200,
+  "duration": "19ms",
+  "ip": "::1",
+  "body": {
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NiwiaWF0IjoxNzc1MjIyNzUwLCJleHAiOjE3NzU4Mjc1NTB9.fL8b3_gHaxr55CPSL2IjrzJnfq_BeZ9UdNsQSeIcSlc"
+  }
+}
+[2026-04-03 18:56:38] INFO: [0mPOST /api/v1/auth/logout [33m401[0m 0.809 ms - 31[0m
+[2026-04-03 18:56:38] INFO: POST /api/v1/auth/logout
+{
+  "status": 401,
+  "duration": "2ms",
+  "ip": "::1"
+}
+[2026-04-03 18:57:20] INFO: [0mPOST /api/v1/auth/logout [32m200[0m 66.570 ms - 52[0m
+[2026-04-03 18:57:20] INFO: POST /api/v1/auth/logout
+{
+  "status": 200,
+  "duration": "68ms",
+  "ip": "::1"
+}
+[2026-04-03 19:04:50] INFO: Redis connected successfully!

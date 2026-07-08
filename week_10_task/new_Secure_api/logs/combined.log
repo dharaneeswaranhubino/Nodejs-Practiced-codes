@@ -1,0 +1,103 @@
+[2026-03-30 15:19:47] INFO: [0mPOST /api/v1/auth/register [32m201[0m 88.109 ms - 141[0m
+[2026-03-30 15:19:47] INFO: POST /api/v1/auth/register
+{
+  "status": 201,
+  "duration": "89ms",
+  "ip": "::1",
+  "body": {
+    "name": "dharanees",
+    "email": "dharan@gmail.com",
+    "password": "***"
+  }
+}
+[2026-03-30 15:24:30] INFO: [0mPOST /api/v1/auth/register [32m201[0m 128.419 ms - 191[0m
+[2026-03-30 15:24:30] INFO: POST /api/v1/auth/register
+{
+  "status": 201,
+  "duration": "128ms",
+  "ip": "::1",
+  "body": {
+    "name": "Guna",
+    "email": "guna@gmail.com",
+    "password": "***"
+  }
+}
+[2026-03-30 15:24:33] INFO: [0mGET /profile/1774864470343_WIN_20260325_14_35_20_Pro.jpg [33m404[0m 1.588 ms - 190[0m
+[2026-03-30 15:24:33] INFO: GET /profile/1774864470343_WIN_20260325_14_35_20_Pro.jpg
+{
+  "status": 404,
+  "duration": "3ms",
+  "ip": "::1"
+}
+[2026-03-30 15:26:54] INFO: [0mPOST /api/v1/auth/login [33m400[0m 3.202 ms - 92[0m
+[2026-03-30 15:26:54] INFO: POST /api/v1/auth/login
+{
+  "status": 400,
+  "duration": "5ms",
+  "ip": "::1"
+}
+[2026-03-30 15:27:14] INFO: [0mPOST /api/v1/auth/login [33m400[0m 0.443 ms - 92[0m
+[2026-03-30 15:27:14] INFO: POST /api/v1/auth/login
+{
+  "status": 400,
+  "duration": "1ms",
+  "ip": "::1"
+}
+[2026-03-30 15:27:27] INFO: [0mPOST /api/v1/auth/login [33m400[0m 0.356 ms - 92[0m
+[2026-03-30 15:27:27] INFO: POST /api/v1/auth/login
+{
+  "status": 400,
+  "duration": "1ms",
+  "ip": "::1"
+}
+[2026-03-30 15:28:02] INFO: [0mPOST /api/v1/auth/login [33m400[0m 1.193 ms - 92[0m
+[2026-03-30 15:28:02] INFO: POST /api/v1/auth/login
+{
+  "status": 400,
+  "duration": "3ms",
+  "ip": "::1"
+}
+[2026-03-30 15:28:09] INFO: [0mPOST /api/v1/auth/login [32m200[0m 124.990 ms - 447[0m
+[2026-03-30 15:28:09] INFO: POST /api/v1/auth/login
+{
+  "status": 200,
+  "duration": "124ms",
+  "ip": "::1",
+  "body": {
+    "email": "dharan@gmail.com",
+    "password": "***"
+  }
+}
+[2026-03-30 15:31:06] INFO: [0mPOST /api/v1/upload/profile-picture [32m200[0m 111.510 ms - 380[0m
+[2026-03-30 15:31:06] INFO: POST /api/v1/upload/profile-picture
+{
+  "status": 200,
+  "duration": "112ms",
+  "ip": "::1",
+  "body": {}
+}
+[2026-03-30 15:31:44] INFO: [0mPOST /api/v1/upload/profile-picture [32m200[0m 52.404 ms - 312[0m
+[2026-03-30 15:31:44] INFO: POST /api/v1/upload/profile-picture
+{
+  "status": 200,
+  "duration": "53ms",
+  "ip": "::1",
+  "body": {}
+}
+[2026-03-30 15:32:55] ERROR: POST /api/v1/upload/profile-picture - Only jpeg,png,jpg,webp files are allowed
+[2026-03-30 15:32:55] INFO: [0mPOST /api/v1/upload/profile-picture [33m400[0m 1.719 ms - 70[0m
+[2026-03-30 15:32:55] INFO: POST /api/v1/upload/profile-picture
+{
+  "status": 400,
+  "duration": "2ms",
+  "ip": "::1",
+  "body": {}
+}
+[2026-03-30 15:34:16] INFO: [0mPOST /api/v1/upload/profile-picture [32m200[0m 55.992 ms - 343[0m
+[2026-03-30 15:34:16] INFO: POST /api/v1/upload/profile-picture
+{
+  "status": 200,
+  "duration": "56ms",
+  "ip": "::1",
+  "body": {}
+}
